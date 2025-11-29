@@ -1,0 +1,5 @@
+../Core/Librerias/HX710.c:24:6:HX710_init	8	static
+../Core/Librerias/HX710.c:31:9:HX710_pulso	16	static
+../Core/Librerias/HX710.c:42:9:HX710_lectura	24	static
+../Core/Librerias/HX710.c:91:9:HX710_promedio	24	static
+../Core/Librerias/HX710.c:104:6:HX710_tarar	16	static
